@@ -8,12 +8,10 @@ $countries4 = [
 
 function changeFontStyle($countries) {
 
-    if (["continent" => "EU"]) {
-        foreach($countries as ["name" => $name]) {
+    foreach($countries as ["name" => $name, "continent" => $continent]) {
+        if ($continent == "EU") {
             echo "<li><strong>". $name ."</strong></li>";
-        }
-    } else {
-        foreach($countries as ["name" => $name]) {
+        } else {
             echo "<li>". $name ."</li>";
         }
     }

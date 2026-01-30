@@ -7,9 +7,9 @@ $countries4 = [
 ];
 
 // foreach loop
-foreach($countries4 as $country) {
-    echo "<label>". $country . "</label>";
-    echo "<select>";
-        echo "<option value='" . $country["name"] . "'>" . $country["name"] . "</option>";  
-    echo "</select>";
+foreach($countries4 as $ISO => $country) {
+    echo "<label>". $country["name"] . "</label>";
+    echo " <select>";
+    echo "<option value='" . $ISO . "'>". $ISO ."</option>";  
+    echo "</select> <br><br>";
 }

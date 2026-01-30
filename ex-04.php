@@ -7,6 +7,6 @@ $countries4 = [
 ];
 
 // foreach loop
-foreach($countries4 as ["name" => $name]) {
+foreach($countries4 as $country) {
     echo "<li>". $name ."</li>";
 }
